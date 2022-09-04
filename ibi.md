@@ -19,15 +19,15 @@ In addition to standard notation (SN), they use negative notation (NN) where dig
 
 This is used "to make life easier", if I understand well, for simpler conversion:
 
-e.g., to convert 5 to IBI: decompose in powers of 2 : 5 = 4 + 1 = (-1)*(2i)^2 + 1*(2i)^0 = (-1)01
+e.g., to convert 5 to IBI: decompose in powers of 2 : 5 = 4 + 1 = (-1) * (2i)^2 + 1 * (2i)^0 = (-1)01
 
 Then convert back negative digits to positive ones, using:
 
-* -1 =  i1 (= i*(2i) + 1 : ✔️)
+* -1 =  i1 (= i * (2i) + 1 : ✔️)
 * -i = i1i
 
 So, 5[base 10] = i101[base 2i].
 
 ***
-###History
+### History
 * 4-Sep-2022 : created
