@@ -8,6 +8,8 @@ My preferred definition and constructions of the natural numbers **N** = { 0, 1,
 
 **Define:** 0 := { } (empty set), and *n*+1 := *n* U { *n* }, for any *n*.
 
+(Remark: +1 is the successor operation, not addition of 1: neither the object 1 nor the operation + are defined yet! But once we've defined 1 and addition +, we can show that the successor operation yields the same result as addition of 1.)
+ 
 Then:
 * 1 := 0+1 = 0 U { 0 } = { 0 }
 * 2 := 1+1 = 1 U { 1 } = { 0, 1 }
@@ -29,6 +31,8 @@ i.e., no definition "distinct" (and contradictory) to the general definition of 
 * n + 0 := n
 * n + (m+1) := (n+1) + m, for any m+1 \in **N** +1 = **N** \ { 0 } 
 
+Exercice: Show that this implies that n + 1 = n+1 (successor of n) for any n in **N**!
+
 **[[Prop]].:** m + n = n + m for all m, n \in **N**.
 
 **Def.:** **Multiplication** is also defined recursively: m * 0 := 0; m * (n+1) := m + ( m * n ).
@@ -37,4 +41,4 @@ i.e., no definition "distinct" (and contradictory) to the general definition of 
 
 ## [[Integers|integers]], and so on
 
-[[Integers|integers]] and [[Fractions|fractions]] are defined through a process of [[symmetrization]] (or [[localization]]), see there for details.
+[[Integers|integers]] **Z** and [[Fractions|fractions]] **Q** are defined, starting out from **N**, through a process of [[symmetrization]] (or [[localization]]): see [[integers]] and [[fractions]] for details.
