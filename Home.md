@@ -9,6 +9,7 @@ When the contents in any of these becomes large enough, we'll outsource the pare
 ## [[Computer science and programming | cs]]
 ## [[Mathematics|math]]
 * [[imaginary binary (number system)|ibi]]
+* [[numbers]], [[integers]] and [[fractions]]
 ## [[Other science stuff|science]]
 
 ***
