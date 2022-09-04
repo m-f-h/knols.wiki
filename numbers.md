@@ -14,10 +14,27 @@ Then:
 * 3 := 2+1 = 2 U { 2 } = { 0, 1, 2 }
 etc.
 
-This has the nice property that #n = n : the number n is a set with n elements.
+This has the nice property that #*n* = *n* : the number *n* is a set with *n* elements.
 <br>
 Hence, also, *E^n* = { (x_k)_{k \in n} | \forall k \in n: x_k \in *E* }
 <br>
 i.e., *E^n* is by definition the set of tuples indexed by *n* = {0, ..., n-1}.
 <br>
 i.e., no definition "distinct" (and contradictory) to the general definition of *E^**I*** for any indexing set ***I***, is needed.
+
+### Addition and multiplication in **N**
+
+...is defined recursively:
+
+* n + 0 := n
+* n + (m+1) := (n+1) + m, for any m+1 \in **N** +1 = **N** \ { 0 } 
+
+**[[Prop]].:** m + n = n + m for all m, n \in **N**.
+
+**Def.:** **Multiplication** is also defined recursively: m * 0 := 0; m * (n+1) := m + ( m * n ).
+
+**[[Prop]].:** It's commutative and distributive over +.
+
+## [[Integers|integers]], and so on
+
+[[Integers|integers]] and [[Fractions|fractions]] are defined through a process of [[symmetrization]] (or [[localization]]), see there for details.
