@@ -8,7 +8,7 @@ Let's for the moment make this the complete index, but with entries listed below
 When the contents in any of these becomes large enough, we'll outsource the parent domains to separate indices:
 ## [[Computer science and programming | cs]]
 ## [[Mathematics|math]]
-* [[Binary imaginary base|bib]]
+* [[imaginary binary (number system)|ibi]]
 ## [[Other science stuff|science]]
 
 ***
@@ -16,4 +16,4 @@ When the contents in any of these becomes large enough, we'll outsource the pare
 That's all, folks!
 
 ### History
-* created 4-Sep-2022 by MFH: [[cs]] / [[math]] { [[bib]] } / [[science]]
+* created 4-Sep-2022 by MFH: [[cs]] / [[math]] { [[ibi]] } / [[science]]
